@@ -1,5 +1,5 @@
 context:
-  version: "2.5.8"
+  version: "2.5.9"
 
 package:
   name: pygame-ce
@@ -7,13 +7,13 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/p/pygame-ce/pygame_ce-${{ version }}.tar.gz
-    sha256: 3c8e69088ead310037972c391306ea58e74d7296b35d1890067749235fd554ba
+    sha256: 3c5fc2def54d7efa57cdbfb8ab00db8f36625d3fc24240aa25798bdaab04b1d0
     patches:
       - patches/meson-search-conda-prefix.patch
 
 build:
   script: ${{ PYTHON }} -m pip install .
-  number: 1
+  number: 0
 
 requirements:
   build:
